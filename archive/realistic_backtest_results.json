@@ -1,0 +1,404 @@
+{
+  "summary": {
+    "total_pnl_pct": -1.5637742456355044,
+    "sharpe_ratio": -250.21617284338302,
+    "max_drawdown_pct": 1.483823989246321,
+    "win_rate": 0.391304347826087,
+    "total_trades": 23,
+    "parameter_changes": 0
+  },
+  "trades": [
+    {
+      "entry_time": 1754548140000,
+      "exit_time": 1754548200000,
+      "side": "long",
+      "entry_price": 114521.2,
+      "exit_price": 114490.0,
+      "pnl_pct": -0.0008724386401818797,
+      "pnl_usd": -8.724386401818798,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754549040000,
+      "exit_time": 1754549100000,
+      "side": "short",
+      "entry_price": 114490.0,
+      "exit_price": 114639.8,
+      "pnl_pct": -0.0019084112149532965,
+      "pnl_usd": -19.06746243268015,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754549160000,
+      "exit_time": 1754549220000,
+      "side": "long",
+      "entry_price": 114639.8,
+      "exit_price": 114691.5,
+      "pnl_pct": -0.000149022241839247,
+      "pnl_usd": -1.4860808147742954,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754549940000,
+      "exit_time": 1754550000000,
+      "side": "short",
+      "entry_price": 114691.5,
+      "exit_price": 114604.2,
+      "pnl_pct": 0.00016117236238084702,
+      "pnl_usd": 1.6070048307212768,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754552220000,
+      "exit_time": 1754552280000,
+      "side": "long",
+      "entry_price": 114604.2,
+      "exit_price": 114716.6,
+      "pnl_pct": 0.0003807668479864503,
+      "pnl_usd": 3.7971323090404736,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754553540000,
+      "exit_time": 1754553600000,
+      "side": "short",
+      "entry_price": 114716.6,
+      "exit_price": 114773.8,
+      "pnl_pct": -0.001098620077652206,
+      "pnl_usd": -10.95997254874141,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754553660000,
+      "exit_time": 1754553720000,
+      "side": "long",
+      "entry_price": 114773.8,
+      "exit_price": 114938.6,
+      "pnl_pct": 0.0008358677677309884,
+      "pnl_usd": 8.329561255868978,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754554380000,
+      "exit_time": 1754554440000,
+      "side": "short",
+      "entry_price": 114938.6,
+      "exit_price": 114900.9,
+      "pnl_pct": -0.0002719987889185039,
+      "pnl_usd": -2.712778777849542,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754554800000,
+      "exit_time": 1754554860000,
+      "side": "long",
+      "entry_price": 114900.9,
+      "exit_price": 115084.2,
+      "pnl_pct": 0.0009952877653700096,
+      "pnl_usd": 9.923798348396963,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754555100000,
+      "exit_time": 1754555160000,
+      "side": "short",
+      "entry_price": 115084.2,
+      "exit_price": 115147.4,
+      "pnl_pct": -0.0011491631344702148,
+      "pnl_usd": -11.469460328636382,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754556840000,
+      "exit_time": 1754556900000,
+      "side": "long",
+      "entry_price": 115147.4,
+      "exit_price": 114976.3,
+      "pnl_pct": -0.002085921523195411,
+      "pnl_usd": -20.795046769555015,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754558820000,
+      "exit_time": 1754558880000,
+      "side": "short",
+      "entry_price": 114976.3,
+      "exit_price": 114968.0,
+      "pnl_pct": -0.0005278112097884266,
+      "pnl_usd": -5.250899370449467,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754559720000,
+      "exit_time": 1754559780000,
+      "side": "long",
+      "entry_price": 114968.0,
+      "exit_price": 114959.1,
+      "pnl_pct": -0.0006774128453134278,
+      "pnl_usd": -6.735645584069624,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754559840000,
+      "exit_time": 1754559900000,
+      "side": "short",
+      "entry_price": 114959.1,
+      "exit_price": 114956.0,
+      "pnl_pct": -0.0005730338877043589,
+      "pnl_usd": -5.693925876284252,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754560860000,
+      "exit_time": 1754560920000,
+      "side": "long",
+      "entry_price": 114956.0,
+      "exit_price": 115248.3,
+      "pnl_pct": 0.0019427119941543107,
+      "pnl_usd": 19.292610133460062,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754561160000,
+      "exit_time": 1754561220000,
+      "side": "short",
+      "entry_price": 115248.3,
+      "exit_price": 115394.6,
+      "pnl_pct": -0.0018694330415286206,
+      "pnl_usd": -18.600960550048857,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754561640000,
+      "exit_time": 1754561700000,
+      "side": "long",
+      "entry_price": 115394.6,
+      "exit_price": 115500.1,
+      "pnl_pct": 0.00031425421986817405,
+      "pnl_usd": 3.1210011678470404,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754564340000,
+      "exit_time": 1754564400000,
+      "side": "short",
+      "entry_price": 115500.1,
+      "exit_price": 116406.1,
+      "pnl_pct": -0.008444149052684802,
+      "pnl_usd": -83.88902775665748,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754565480000,
+      "exit_time": 1754565540000,
+      "side": "long",
+      "entry_price": 116406.1,
+      "exit_price": 116600.0,
+      "pnl_pct": 0.0010657202672368043,
+      "pnl_usd": 10.49807514178547,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754565540000,
+      "exit_time": 1754565600000,
+      "side": "short",
+      "entry_price": 116600.0,
+      "exit_price": 116511.0,
+      "pnl_pct": 0.0001632933104631218,
+      "pnl_usd": 1.6102653046738822,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754565840000,
+      "exit_time": 1754565900000,
+      "side": "long",
+      "entry_price": 116511.0,
+      "exit_price": 116694.7,
+      "pnl_pct": 0.0009766751637184223,
+      "pnl_usd": 9.632745750586412,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754566140000,
+      "exit_time": 1754566200000,
+      "side": "short",
+      "entry_price": 116694.7,
+      "exit_price": 116694.9,
+      "pnl_pct": -0.0006017138738948477,
+      "pnl_usd": -5.940376022356248,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    },
+    {
+      "entry_time": 1754566800000,
+      "exit_time": 1754566860000,
+      "side": "long",
+      "entry_price": 116694.9,
+      "exit_price": 116494.5,
+      "pnl_pct": -0.002317298699428974,
+      "pnl_usd": -22.863595572011867,
+      "parameters": {
+        "ema_short": 9,
+        "ema_long": 21,
+        "rsi_period": 14,
+        "rsi_oversold": 30.0,
+        "rsi_overbought": 70.0,
+        "volume_threshold": 1.2
+      }
+    }
+  ],
+  "parameter_history": []
+}

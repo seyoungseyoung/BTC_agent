@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-08-07T17:15:50.750789",
+  "final_stats": {
+    "total_trades": 0,
+    "total_pnl": 0,
+    "win_rate": 0,
+    "portfolio_value": 10000.0,
+    "roi_percent": 0.0
+  },
+  "system_performance": {
+    "signals_generated": 10,
+    "trades_executed": 7,
+    "feature_computation_ms": 0.17599999955564272
+  }
+}

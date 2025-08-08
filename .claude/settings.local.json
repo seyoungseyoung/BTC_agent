@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(conda create:*)",
+      "Bash(conda activate:*)",
+      "Bash(pip install:*)",
+      "Bash(poetry install:*)",
+      "Bash(C:UserstpdudAnaconda3envsbtc-agentpython.exe -m pip install poetry)",
+      "Bash(\"/c/Users/tpdud/Anaconda3/envs/btc-agent/python.exe\" -m pip install poetry)",
+      "Bash(conda info:*)",
+      "Bash(conda list:*)",
+      "Bash(C:UserstpdudAnaconda3envsbtc-agentpython.exe -m pip list)",
+      "Bash(\"C:\\Users\\tpdud\\Anaconda3\\envs\\btc-agent\\python.exe\" -m pip list)",
+      "Bash(timeout:*)",
+      "Bash(move backtest_engine.py archive/)",
+      "Bash(move debug_backtest.py archive/)",
+      "Bash(move final_backtest_engine.py archive/)",
+      "Bash(move fixed_backtest.py archive/)",
+      "Bash(move improved_backtest_engine.py archive/)",
+      "Bash(move ultimate_backtest_clean.py archive/)",
+      "Bash(move ultimate_backtest_engine.py archive/)",
+      "Bash(mv:*)",
+      "Bash(rmdir:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "config": {
+    "timeframe": "15m",
+    "period": "2025-08-04 20:45 to 08-07 20:30",
+    "duration_hours": 72,
+    "trend_emas": "20/50",
+    "base_risk_pct": 2.0,
+    "stop_loss_atr": 2.0,
+    "take_profit_atr": 3.0
+  },
+  "performance": {
+    "total_return_pct": -0.01652025624005546,
+    "final_balance": 9998.347974375994,
+    "win_rate": 0.0,
+    "profit_factor": 0.0,
+    "sharpe_ratio": -51.75176671381246,
+    "max_drawdown_pct": 0.27140409754572725,
+    "avg_win_pct": 0,
+    "avg_loss_pct": 0.43023035399982784
+  },
+  "activity": {
+    "total_trades": 2,
+    "winning_trades": 0,
+    "losing_trades": 2,
+    "signals_generated": 5,
+    "risk_exits": 2,
+    "avg_hold_hours": 6.25,
+    "avg_position_size_pct": 1.9200000000000002
+  },
+  "costs": {
+    "total_fees_pct": 0.08,
+    "avg_fee_per_trade_pct": 0.04,
+    "maker_ratio_actual": 1.0,
+    "maker_ratio_target": 0.7
+  },
+  "close_reasons": {
+    "stop_loss": 2
+  },
+  "recent_trades": [
+    {
+      "entry_time": 1754405100000,
+      "exit_time": 1754419500000,
+      "side": "short",
+      "entry_price": 112975.6,
+      "exit_price": 113595.9,
+      "position_size": 0.019200000000000002,
+      "pnl_pct": -0.005890566104539284,
+      "pnl_usd": -1.1309886920715428,
+      "fees": 0.0004,
+      "is_maker_exit": true,
+      "hold_hours": 4.0,
+      "close_reason": "stop_loss"
+    },
+    {
+      "entry_time": 1754494200000,
+      "exit_time": 1754524800000,
+      "side": "long",
+      "entry_price": 115166.5,
+      "exit_price": 114900.0,
+      "position_size": 0.019200000000000002,
+      "pnl_pct": -0.0027140409754572727,
+      "pnl_usd": -0.5210369319344575,
+      "fees": 0.0004,
+      "is_maker_exit": true,
+      "hold_hours": 8.5,
+      "close_reason": "stop_loss"
+    }
+  ],
+  "all_trades": [
+    {
+      "entry_time": 1754405100000,
+      "exit_time": 1754419500000,
+      "side": "short",
+      "entry_price": 112975.6,
+      "exit_price": 113595.9,
+      "position_size": 0.019200000000000002,
+      "pnl_pct": -0.005890566104539284,
+      "pnl_usd": -1.1309886920715428,
+      "fees": 0.0004,
+      "is_maker_exit": true,
+      "hold_hours": 4.0,
+      "close_reason": "stop_loss"
+    },
+    {
+      "entry_time": 1754494200000,
+      "exit_time": 1754524800000,
+      "side": "long",
+      "entry_price": 115166.5,
+      "exit_price": 114900.0,
+      "position_size": 0.019200000000000002,
+      "pnl_pct": -0.0027140409754572727,
+      "pnl_usd": -0.5210369319344575,
+      "fees": 0.0004,
+      "is_maker_exit": true,
+      "hold_hours": 8.5,
+      "close_reason": "stop_loss"
+    }
+  ]
+}

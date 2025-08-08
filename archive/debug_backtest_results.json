@@ -1,0 +1,197 @@
+{
+  "signals_generated": 13,
+  "trades_executed": 1,
+  "final_balance": 9898.77064522022,
+  "total_return_pct": -1.012293547797799,
+  "trades": [
+    {
+      "side": "short",
+      "entry_price": 115500.1,
+      "exit_price": 116600.0,
+      "pnl_pct": -0.01012293547797789,
+      "timestamp": 1754565720000
+    }
+  ],
+  "debug_log": [
+    {
+      "time": "19:13",
+      "price": 115461.4,
+      "ema_short": 115373.37549960378,
+      "ema_long": 115256.17767786788,
+      "rsi": 69.88495290023789,
+      "vol_ratio": 0.8636145895219994,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "NONE",
+      "reason": "Low volume (0.9x < 1.2x), Neutral RSI (69.9)"
+    },
+    {
+      "time": "19:15",
+      "price": 115500.1,
+      "ema_short": 115411.36431974643,
+      "ema_long": 115294.5691552627,
+      "rsi": 71.22218055481274,
+      "vol_ratio": 1.4575948885797088,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 71.2, Vol 1.5x"
+    },
+    {
+      "time": "19:16",
+      "price": 115574.0,
+      "ema_short": 115443.89145579714,
+      "ema_long": 115319.97195932972,
+      "rsi": 74.41615719622882,
+      "vol_ratio": 1.9004552178280083,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 74.4, Vol 1.9x"
+    },
+    {
+      "time": "19:17",
+      "price": 115602.8,
+      "ema_short": 115475.67316463772,
+      "ema_long": 115345.68359939066,
+      "rsi": 75.55483175057678,
+      "vol_ratio": 3.3177000444065787,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 75.6, Vol 3.3x"
+    },
+    {
+      "time": "19:18",
+      "price": 115621.3,
+      "ema_short": 115504.79853171017,
+      "ema_long": 115370.73963580967,
+      "rsi": 76.28499665071853,
+      "vol_ratio": 1.6071346718660307,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 76.3, Vol 1.6x"
+    },
+    {
+      "time": "19:26",
+      "price": 115660.3,
+      "ema_short": 115580.52959762985,
+      "ema_long": 115487.36888783377,
+      "rsi": 71.47627062870266,
+      "vol_ratio": 1.6196133483743564,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 71.5, Vol 1.6x"
+    },
+    {
+      "time": "19:27",
+      "price": 115756.8,
+      "ema_short": 115615.7836781039,
+      "ema_long": 115511.86262530343,
+      "rsi": 75.98414754946049,
+      "vol_ratio": 3.589819181298614,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 76.0, Vol 3.6x"
+    },
+    {
+      "time": "19:30",
+      "price": 115857.6,
+      "ema_short": 115723.00284318921,
+      "ema_long": 115591.87920759084,
+      "rsi": 79.79222161576189,
+      "vol_ratio": 1.3862081467533398,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 79.8, Vol 1.4x"
+    },
+    {
+      "time": "19:31",
+      "price": 115850.9,
+      "ema_short": 115748.58227455139,
+      "ema_long": 115615.4265523553,
+      "rsi": 78.81346891761177,
+      "vol_ratio": 1.892025344881727,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 78.8, Vol 1.9x"
+    },
+    {
+      "time": "19:32",
+      "price": 115897.5,
+      "ema_short": 115778.36581964111,
+      "ema_long": 115641.06959305027,
+      "rsi": 80.59623445813001,
+      "vol_ratio": 2.470899619854144,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 80.6, Vol 2.5x"
+    },
+    {
+      "time": "19:33",
+      "price": 115955.4,
+      "ema_short": 115813.77265571289,
+      "ema_long": 115669.64508459115,
+      "rsi": 82.55987219619745,
+      "vol_ratio": 1.0822925567949915,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "NONE",
+      "reason": "Low volume (1.1x < 1.2x)"
+    },
+    {
+      "time": "19:34",
+      "price": 116070.8,
+      "ema_short": 115865.17812457032,
+      "ema_long": 115706.11371326468,
+      "rsi": 85.67209083671924,
+      "vol_ratio": 2.168917613810971,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 85.7, Vol 2.2x"
+    },
+    {
+      "time": "19:39",
+      "price": 116262.0,
+      "ema_short": 116019.23993585922,
+      "ema_long": 115846.9826845314,
+      "rsi": 80.8281626618546,
+      "vol_ratio": 2.3633546122540103,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 80.8, Vol 2.4x"
+    },
+    {
+      "time": "19:40",
+      "price": 116323.2,
+      "ema_short": 116080.03194868738,
+      "ema_long": 115890.27516775581,
+      "rsi": 82.21040169609749,
+      "vol_ratio": 2.145777449360074,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 82.2, Vol 2.1x"
+    },
+    {
+      "time": "20:19",
+      "price": 116600.0,
+      "ema_short": 116461.04245790481,
+      "ema_long": 116406.3842814575,
+      "rsi": 73.5586757862525,
+      "vol_ratio": 3.3311398086369106,
+      "ema_cross_up": "False",
+      "ema_cross_down": "False",
+      "signal": "SHORT (RSI)",
+      "reason": "RSI overbought 73.6, Vol 3.3x"
+    }
+  ]
+}
